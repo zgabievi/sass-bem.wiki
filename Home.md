@@ -24,10 +24,10 @@
 		- [before](https://github.com/zgabievi/bem/blob/master/DOCS.md#before)
 		- [after](https://github.com/zgabievi/bem/blob/master/DOCS.md#after)
 + [Functions](https://github.com/zgabievi/bem/blob/master/DOCS.md#functions)
-	- [bem-index()](https://github.com/zgabievi/bem/blob/master/DOCS.md#bem-index)
-	- [get-block()](https://github.com/zgabievi/bem/blob/master/DOCS.md#get-block)
-	- [is-block()](https://github.com/zgabievi/bem/blob/master/DOCS.md#is-block)
-	- [is-element()](https://github.com/zgabievi/bem/blob/master/DOCS.md#is-element)
-	- [is-modifier()](https://github.com/zgabievi/bem/blob/master/DOCS.md#is-modifier)
-	- [math-min()](https://github.com/zgabievi/bem/blob/master/DOCS.md#math-min)
-	- [explode()](https://github.com/zgabievi/bem/blob/master/DOCS.md#explode)
+	- [bem-index()](https://github.com/zgabievi/bem/blob/master/DOCS.md#bem-index) - Returns first index of bem separator
+	- [get-block()](https://github.com/zgabievi/bem/blob/master/DOCS.md#get-block) - Returns bem block from string
+	- [is-block()](https://github.com/zgabievi/bem/blob/master/DOCS.md#is-block) - Checks if given string is block
+	- [is-element()](https://github.com/zgabievi/bem/blob/master/DOCS.md#is-element) - Checks if given string is element
+	- [is-modifier()](https://github.com/zgabievi/bem/blob/master/DOCS.md#is-modifier) - Checks if given string is modifier
+	- [math-min()](https://github.com/zgabievi/bem/blob/master/DOCS.md#math-min) - Returns smallest number from 2 numbers, or default
+	- [explode()](https://github.com/zgabievi/bem/blob/master/DOCS.md#explode) - Returns list from string
