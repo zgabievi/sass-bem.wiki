@@ -1,29 +1,29 @@
-+ [Mixins](https://github.com/zgabievi/bem/wiki/Mixins)
-	- [Block](https://github.com/zgabievi/bem/wiki/Mixins#block-mixin)
-	- [Element](https://github.com/zgabievi/bem/wiki/Mixins#element-mixin)
-	- [Modifier](https://github.com/zgabievi/bem/wiki/Mixins#modifier-mixin)
-	- [Relations](https://github.com/zgabievi/bem/wiki/Mixins#relations)
-		- [at](https://github.com/zgabievi/bem/wiki/Mixins#at)
-		- [duo](https://github.com/zgabievi/bem/wiki/Mixins#duo)
-		- [with](https://github.com/zgabievi/bem/wiki/Mixins#with)
-		- [while](https://github.com/zgabievi/bem/wiki/Mixins#while)
-	- [States](https://github.com/zgabievi/bem/wiki/Mixins#states)
-		- [is](https://github.com/zgabievi/bem/wiki/Mixins#is)
-		- [hover](https://github.com/zgabievi/bem/wiki/Mixins#hover)
-		- [focus](https://github.com/zgabievi/bem/wiki/Mixins#focus)
-		- [active](https://github.com/zgabievi/bem/wiki/Mixins#active)
-		- [checked](https://github.com/zgabievi/bem/wiki/Mixins#checked)
-		- [disabled](https://github.com/zgabievi/bem/wiki/Mixins#disabled)
-		- [readonly](https://github.com/zgabievi/bem/wiki/Mixins#readonly)
-		- [contenteditable](https://github.com/zgabievi/bem/wiki/Mixins#contenteditable)
-	- [Pseudo Element](https://github.com/zgabievi/bem/wiki/Mixins#pseudo-elements)
-		- [first](https://github.com/zgabievi/bem/wiki/Mixins#first)
-		- [last](https://github.com/zgabievi/bem/wiki/Mixins#last)
-		- [even](https://github.com/zgabievi/bem/wiki/Mixins#even)
-		- [odd](https://github.com/zgabievi/bem/wiki/Mixins#odd)
-		- [before](https://github.com/zgabievi/bem/wiki/Mixins#before)
-		- [after](https://github.com/zgabievi/bem/wiki/Mixins#after)
-+ [Functions](https://github.com/zgabievi/bem/wiki/Functions)
++ [Mixins](https://github.com/zgabievi/bem/wiki/Mixins) - Collection of BEM Mixins
+	- [Block](https://github.com/zgabievi/bem/wiki/Mixins#block-mixin) - Creates block type selector
+	- [Element](https://github.com/zgabievi/bem/wiki/Mixins#element-mixin) - Creates element type selector
+	- [Modifier](https://github.com/zgabievi/bem/wiki/Mixins#modifier-mixin) - Creates modifier type selector
+	- [Relations](https://github.com/zgabievi/bem/wiki/Mixins#relations) - Relationship Mixins
+		- [at](https://github.com/zgabievi/bem/wiki/Mixins#at) - Relates selector at modifier
+		- [duo](https://github.com/zgabievi/bem/wiki/Mixins#duo) - Relates same classed neighbour elements
+		- [with](https://github.com/zgabievi/bem/wiki/Mixins#with) - Relates any neighbour elements
+		- [while](https://github.com/zgabievi/bem/wiki/Mixins#while) - Creates one selector with several modifier classes
+	- [States](https://github.com/zgabievi/bem/wiki/Mixins#states) - Element State Mixins
+		- [is](https://github.com/zgabievi/bem/wiki/Mixins#is) - Addes state to selector
+		- [hover](https://github.com/zgabievi/bem/wiki/Mixins#hover) - Addes hover state to selector
+		- [focus](https://github.com/zgabievi/bem/wiki/Mixins#focus) - Addes focus state to selector
+		- [active](https://github.com/zgabievi/bem/wiki/Mixins#active) - Addes active state to selector
+		- [checked](https://github.com/zgabievi/bem/wiki/Mixins#checked) - Addes checked state to selector
+		- [disabled](https://github.com/zgabievi/bem/wiki/Mixins#disabled) - Addes disabled state to selector
+		- [readonly](https://github.com/zgabievi/bem/wiki/Mixins#readonly) - Addes readonly state to selector
+		- [contenteditable](https://github.com/zgabievi/bem/wiki/Mixins#contenteditable) - Addes contenteditable state to selector
+	- [**Pseudo Element**](https://github.com/zgabievi/bem/wiki/Mixins#pseudo-elements) - Pseudo Class Mixins
+		- [first](https://github.com/zgabievi/bem/wiki/Mixins#first) - Takes pseudo element of selector
+		- [last](https://github.com/zgabievi/bem/wiki/Mixins#last) - Takes pseudo element of selector
+		- [even](https://github.com/zgabievi/bem/wiki/Mixins#even) - Takes pseudo element of selector
+		- [odd](https://github.com/zgabievi/bem/wiki/Mixins#odd) - Takes pseudo element of selector
+		- [before](https://github.com/zgabievi/bem/wiki/Mixins#before) - Creates pseudo element of selector
+		- [after](https://github.com/zgabievi/bem/wiki/Mixins#after) - Creates pseudo element of selector
++ [Functions](https://github.com/zgabievi/bem/wiki/Functions) - Collection of helper functions
 	- [bem-index()](https://github.com/zgabievi/bem/wiki/Functions#bem-index) - Returns first index of bem separator
 	- [get-block()](https://github.com/zgabievi/bem/wiki/Functions#get-block) - Returns bem block from string
 	- [is-block()](https://github.com/zgabievi/bem/wiki/Functions#is-block) - Checks if given string is block
