@@ -1,33 +1,33 @@
-+ [Mixins](https://github.com/zgabievi/bem/blob/master/DOCS.md#mixins)
-	- [Block](https://github.com/zgabievi/bem/blob/master/DOCS.md#block-mixin)
-	- [Element](https://github.com/zgabievi/bem/blob/master/DOCS.md#element-mixin)
-	- [Modifier](https://github.com/zgabievi/bem/blob/master/DOCS.md#modifier-mixin)
-	- [Relations](https://github.com/zgabievi/bem/blob/master/DOCS.md#relations)
-		- [at](https://github.com/zgabievi/bem/blob/master/DOCS.md#at)
-		- [duo](https://github.com/zgabievi/bem/blob/master/DOCS.md#duo)
-		- [with](https://github.com/zgabievi/bem/blob/master/DOCS.md#with)
-		- [while](https://github.com/zgabievi/bem/blob/master/DOCS.md#while)
-	- [States](https://github.com/zgabievi/bem/blob/master/DOCS.md#states)
-		- [is](https://github.com/zgabievi/bem/blob/master/DOCS.md#is)
-		- [hover](https://github.com/zgabievi/bem/blob/master/DOCS.md#hover)
-		- [focus](https://github.com/zgabievi/bem/blob/master/DOCS.md#focus)
-		- [active](https://github.com/zgabievi/bem/blob/master/DOCS.md#active)
-		- [checked](https://github.com/zgabievi/bem/blob/master/DOCS.md#checked)
-		- [disabled](https://github.com/zgabievi/bem/blob/master/DOCS.md#disabled)
-		- [readonly](https://github.com/zgabievi/bem/blob/master/DOCS.md#readonly)
-		- [contenteditable](https://github.com/zgabievi/bem/blob/master/DOCS.md#contenteditable)
-	- [Pseudo Element](https://github.com/zgabievi/bem/blob/master/DOCS.md#pseudo-elements)
-		- [first](https://github.com/zgabievi/bem/blob/master/DOCS.md#first)
-		- [last](https://github.com/zgabievi/bem/blob/master/DOCS.md#last)
-		- [even](https://github.com/zgabievi/bem/blob/master/DOCS.md#even)
-		- [odd](https://github.com/zgabievi/bem/blob/master/DOCS.md#odd)
-		- [before](https://github.com/zgabievi/bem/blob/master/DOCS.md#before)
-		- [after](https://github.com/zgabievi/bem/blob/master/DOCS.md#after)
-+ [Functions](https://github.com/zgabievi/bem/blob/master/DOCS.md#functions)
-	- [bem-index()](https://github.com/zgabievi/bem/blob/master/DOCS.md#bem-index) - Returns first index of bem separator
-	- [get-block()](https://github.com/zgabievi/bem/blob/master/DOCS.md#get-block) - Returns bem block from string
-	- [is-block()](https://github.com/zgabievi/bem/blob/master/DOCS.md#is-block) - Checks if given string is block
-	- [is-element()](https://github.com/zgabievi/bem/blob/master/DOCS.md#is-element) - Checks if given string is element
-	- [is-modifier()](https://github.com/zgabievi/bem/blob/master/DOCS.md#is-modifier) - Checks if given string is modifier
-	- [math-min()](https://github.com/zgabievi/bem/blob/master/DOCS.md#math-min) - Returns smallest number from 2 numbers, or default
-	- [explode()](https://github.com/zgabievi/bem/blob/master/DOCS.md#explode) - Returns list from string
++ [Mixins](https://github.com/zgabievi/bem/wiki/Mixins)
+	- [Block](https://github.com/zgabievi/bem/wiki/Mixins#block-mixin)
+	- [Element](https://github.com/zgabievi/bem/wiki/Mixins#element-mixin)
+	- [Modifier](https://github.com/zgabievi/bem/wiki/Mixins#modifier-mixin)
+	- [Relations](https://github.com/zgabievi/bem/wiki/Mixins#relations)
+		- [at](https://github.com/zgabievi/bem/wiki/Mixins#at)
+		- [duo](https://github.com/zgabievi/bem/wiki/Mixins#duo)
+		- [with](https://github.com/zgabievi/bem/wiki/Mixins#with)
+		- [while](https://github.com/zgabievi/bem/wiki/Mixins#while)
+	- [States](https://github.com/zgabievi/bem/wiki/Mixins#states)
+		- [is](https://github.com/zgabievi/bem/wiki/Mixins#is)
+		- [hover](https://github.com/zgabievi/bem/wiki/Mixins#hover)
+		- [focus](https://github.com/zgabievi/bem/wiki/Mixins#focus)
+		- [active](https://github.com/zgabievi/bem/wiki/Mixins#active)
+		- [checked](https://github.com/zgabievi/bem/wiki/Mixins#checked)
+		- [disabled](https://github.com/zgabievi/bem/wiki/Mixins#disabled)
+		- [readonly](https://github.com/zgabievi/bem/wiki/Mixins#readonly)
+		- [contenteditable](https://github.com/zgabievi/bem/wiki/Mixins#contenteditable)
+	- [Pseudo Element](https://github.com/zgabievi/bem/wiki/Mixins#pseudo-elements)
+		- [first](https://github.com/zgabievi/bem/wiki/Mixins#first)
+		- [last](https://github.com/zgabievi/bem/wiki/Mixins#last)
+		- [even](https://github.com/zgabievi/bem/wiki/Mixins#even)
+		- [odd](https://github.com/zgabievi/bem/wiki/Mixins#odd)
+		- [before](https://github.com/zgabievi/bem/wiki/Mixins#before)
+		- [after](https://github.com/zgabievi/bem/wiki/Mixins#after)
++ [Functions](https://github.com/zgabievi/bem/wiki/Functions)
+	- [bem-index()](https://github.com/zgabievi/bem/wiki/Functions#bem-index) - Returns first index of bem separator
+	- [get-block()](https://github.com/zgabievi/bem/wiki/Functions#get-block) - Returns bem block from string
+	- [is-block()](https://github.com/zgabievi/bem/wiki/Functions#is-block) - Checks if given string is block
+	- [is-element()](https://github.com/zgabievi/bem/wiki/Functions#is-element) - Checks if given string is element
+	- [is-modifier()](https://github.com/zgabievi/bem/wiki/Functions#is-modifier) - Checks if given string is modifier
+	- [math-min()](https://github.com/zgabievi/bem/wiki/Functions#math-min) - Returns smallest number from 2 numbers, or default
+	- [explode()](https://github.com/zgabievi/bem/wiki/Functions#explode) - Returns list from string
