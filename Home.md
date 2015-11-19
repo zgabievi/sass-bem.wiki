@@ -1,13 +1,13 @@
-+ [#Mixins](https://github.com/zgabievi/bem/wiki/Mixins) - Collection of BEM Mixins
++ [**Mixins**](https://github.com/zgabievi/bem/wiki/Mixins) - Collection of BEM Mixins
 	- [Block](https://github.com/zgabievi/bem/wiki/Mixins#block-mixin) - Creates block type selector
 	- [Element](https://github.com/zgabievi/bem/wiki/Mixins#element-mixin) - Creates element type selector
 	- [Modifier](https://github.com/zgabievi/bem/wiki/Mixins#modifier-mixin) - Creates modifier type selector
-	- [Relations](https://github.com/zgabievi/bem/wiki/Mixins#relations) - Relationship Mixins
+	- [**Relations**](https://github.com/zgabievi/bem/wiki/Mixins#relations) - Relationship Mixins
 		- [at](https://github.com/zgabievi/bem/wiki/Mixins#at) - Relates selector at modifier
 		- [duo](https://github.com/zgabievi/bem/wiki/Mixins#duo) - Relates same classed neighbour elements
 		- [with](https://github.com/zgabievi/bem/wiki/Mixins#with) - Relates any neighbour elements
 		- [while](https://github.com/zgabievi/bem/wiki/Mixins#while) - Creates one selector with several modifier classes
-	- [States](https://github.com/zgabievi/bem/wiki/Mixins#states) - Element State Mixins
+	- [**States**](https://github.com/zgabievi/bem/wiki/Mixins#states) - Element State Mixins
 		- [is](https://github.com/zgabievi/bem/wiki/Mixins#is) - Addes state to selector
 		- [hover](https://github.com/zgabievi/bem/wiki/Mixins#hover) - Addes hover state to selector
 		- [focus](https://github.com/zgabievi/bem/wiki/Mixins#focus) - Addes focus state to selector
@@ -23,7 +23,7 @@
 		- [odd](https://github.com/zgabievi/bem/wiki/Mixins#odd) - Takes pseudo element of selector
 		- [before](https://github.com/zgabievi/bem/wiki/Mixins#before) - Creates pseudo element of selector
 		- [after](https://github.com/zgabievi/bem/wiki/Mixins#after) - Creates pseudo element of selector
-+ [Functions](https://github.com/zgabievi/bem/wiki/Functions) - Collection of helper functions
++ [**Functions**](https://github.com/zgabievi/bem/wiki/Functions) - Collection of helper functions
 	- [bem-index()](https://github.com/zgabievi/bem/wiki/Functions#bem-index) - Returns first index of bem separator
 	- [get-block()](https://github.com/zgabievi/bem/wiki/Functions#get-block) - Returns bem block from string
 	- [is-block()](https://github.com/zgabievi/bem/wiki/Functions#is-block) - Checks if given string is block
