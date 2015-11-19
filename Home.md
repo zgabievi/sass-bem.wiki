@@ -1,4 +1,4 @@
-+ [Mixins](https://github.com/zgabievi/bem/wiki/Mixins) - Collection of BEM Mixins
++ [#Mixins](https://github.com/zgabievi/bem/wiki/Mixins) - Collection of BEM Mixins
 	- [Block](https://github.com/zgabievi/bem/wiki/Mixins#block-mixin) - Creates block type selector
 	- [Element](https://github.com/zgabievi/bem/wiki/Mixins#element-mixin) - Creates element type selector
 	- [Modifier](https://github.com/zgabievi/bem/wiki/Mixins#modifier-mixin) - Creates modifier type selector
