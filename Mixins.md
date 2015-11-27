@@ -29,6 +29,10 @@ CSS Output:
 	@include e(item) {
 		padding: 0.5em 1em;
 	}
+
+	@include e(first second third) {
+		color: green;
+	}
 }
 ```
 
@@ -39,6 +43,12 @@ CSS Output:
 ```css
 .list__item {
 	padding: 0.5em 1em;
+}
+
+.list__first,
+.list__second,
+.list__third {
+	color: green;
 }
 ```
 
@@ -53,6 +63,10 @@ CSS Output:
 	@include m(ordered) {
 		list-style-type: decimal;
 	}
+
+	@include m(alpha beta gamma) {
+		color: orange;
+	}
 }
 ```
 
@@ -63,6 +77,12 @@ CSS Output:
 ```css
 .list--ordered {
 	list-style-type: decimal;
+}
+
+.list--alpha,
+.list--beta,
+.list--gamma {
+	color: orange;
 }
 ```
 
