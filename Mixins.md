@@ -200,6 +200,46 @@ a.is-active {
 
 ---
 
+#### has(...)
+
+```scss
+a {
+	@include has(child) {
+		margin-left: 5px;
+	}
+}
+```
+
+CSS Output:
+
+```css
+a.has-child {
+	margin-left: 5px;
+}
+```
+
+---
+
+#### js(...)
+
+```scss
+div {
+	@include js(target) {
+		border: 1px dashed orange;
+	}
+}
+```
+
+CSS Output:
+
+```css
+div.js-target {
+	border: 1px dashed orange;
+}
+```
+
+---
+
 #### hover()
 
 ```scss
@@ -320,7 +360,7 @@ input[readonly] {
 
 ---
 
-#### contenteditable()
+#### editable() || contenteditable()
 
 ```scss
 .box {		
