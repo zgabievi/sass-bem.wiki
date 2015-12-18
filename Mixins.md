@@ -393,7 +393,7 @@ a {
 CSS Output:
 
 ```css
-a:first-child {
+a:first-of-type {
 	color: orange;
 }
 ```
@@ -413,7 +413,7 @@ a {
 CSS Output:
 
 ```css
-a:last-child {
+a:last-of-type {
 	color: blue;
 }
 ```
