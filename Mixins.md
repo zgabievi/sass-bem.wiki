@@ -497,3 +497,27 @@ a:after {
 	color: sky;
 }
 ```
+
+----
+
+### Parse mixin:
+
+#### parse(...)
+
+```scss
+@include b('block') {
+	@include parse(':hover', 'm:hover) {
+		background: transparent;
+	}
+}
+```
+
+> In this example `:hover` will do `&:hover` and `m:hover` will find **mixin** with name "m" and pass "hover" as argument.
+
+CSS Output:
+
+```css
+.block:hover, .block--hover{
+	background: transparent;
+}
+```
