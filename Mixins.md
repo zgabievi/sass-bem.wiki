@@ -512,7 +512,7 @@ a:after {
 }
 ```
 
-> In this example `:hover` will do `&:hover` and `m:hover` will find **mixin** with name "m" and pass "hover" as argument.
+> In this example `:hover` will do `&:hover` (`hover` will do the same) and `m:hover` will find **mixin** with name "m" and pass "hover" as argument.
 
 CSS Output:
 
