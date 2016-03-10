@@ -506,18 +506,18 @@ a:after {
 
 ```scss
 @include b('block') {
-	@include parse(':hover', 'm:hover) {
+	@include parse(':hover', 'm:hover', '[disabled]') {
 		background: transparent;
 	}
 }
 ```
 
-> In this example `:hover` will do `&:hover` *(`hover` will do the same)* and `m:hover` will find **mixin** with name "m" and pass "hover" as argument.
+> In this example `:hover` will do `&:hover` and `m:hover` will find **mixin** with name "m" and pass "hover" as argument.
 
 CSS Output:
 
 ```css
-.block:hover, .block--hover{
+.block:hover, .block--hover, .block[disabled] {
 	background: transparent;
 }
 ```
