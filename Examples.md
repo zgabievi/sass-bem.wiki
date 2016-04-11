@@ -353,3 +353,5 @@
 ![Result](http://i.imgsafe.org/cfaaf85.png)
 
 ---
+
+> More examples are coming soon...
