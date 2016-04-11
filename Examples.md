@@ -228,3 +228,128 @@
 ![Result](http://i.imgsafe.org/82eeb94.png)
 
 ---
+
+### [Nicole Sullivan](https://github.com/stubbornella/oocss/wiki/Carousel-#accordion)'s accordion component
+
+`index.html`
+
+```html
+<div class="c-accordion">
+  <input type="checkbox" class="c-accordion__checker u-outskirt" name="accordion" id="accordion_1" checked />
+
+  <label class="c-accordion__control" for="accordion_1">Lorem ipsum dolor sit amet.</label>
+
+  <div class="c-accordion__content">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam dolor reiciendis, qui ratione veniam aperiam impedit, officiis, numquam vitae itaque nemo facilis magni recusandae totam iste eius fuga sapiente iusto tempore. Esse quisquam tempora aperiam voluptas quaerat facilis architecto odit, assumenda rem quod, in consectetur, pariatur enim adipisci unde veniam sit natus minima placeat! Dolorum, in deleniti molestias totam quas odit officia dolore repudiandae necessitatibus asperiores odio inventore ab voluptatum possimus id laudantium ea, quidem nihil eum deserunt nulla. Illum.</p>
+  </div>
+  <!-- /.c-accordion__content -->
+</div>
+<!-- /.c-accordion -->
+
+<div class="c-accordion">
+  <input type="checkbox" class="c-accordion__checker u-outskirt" name="accordion" id="accordion_2" />
+
+  <label class="c-accordion__control" for="accordion_2">Lorem ipsum dolor sit amet, consectetur.</label>
+
+  <div class="c-accordion__content">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam aliquid corrupti, ea iusto nesciunt id voluptate dolor ullam maxime aspernatur dicta culpa ratione quae facere. Quisquam quidem officiis iusto impedit molestias asperiores laudantium atque nulla earum quibusdam. Voluptatum inventore officiis, amet excepturi earum non expedita eveniet assumenda autem eos pariatur labore hic nisi, dicta voluptas accusantium accusamus commodi. Nemo totam beatae quibusdam, quas error ad.</p>
+  </div>
+  <!-- /.c-accordion__content -->
+</div>
+<!-- /.c-accordion -->
+
+<div class="c-accordion">
+  <input type="checkbox" class="c-accordion__checker u-outskirt" name="accordion" id="accordion_3" />
+
+  <label class="c-accordion__control" for="accordion_3">Lorem ipsum dolor sit.</label>
+
+  <div class="c-accordion__content">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed, quidem soluta laborum. Et illo ratione eos, eveniet tempora quibusdam non odio, accusamus perspiciatis, quaerat eius. Ullam a quibusdam veniam esse nulla voluptate omnis. Expedita dolorem exercitationem repellendus voluptatibus est quos unde nemo iure, perspiciatis quas nesciunt maxime molestias consequuntur eveniet! Explicabo adipisci consectetur inventore delectus hic accusamus facilis nam modi. Quisquam, nemo.</p>
+  </div>
+  <!-- /.c-accordion__content -->
+</div>
+<!-- /.c-accordion -->
+```
+
+---
+
+`app.scss`
+
+```scss
+@import "bower_components/sass-bem/bem";
+
+// coding...
+@include component('accordion') { // or c('accordion')
+
+  @include element('control') { // or e('control')
+    cursor: pointer;
+
+    @include parse('ha') { // or p('ha')
+      text-decoration: underline;
+    }
+  }
+
+  @include element('content') { // or e('content')
+    display: none;
+  }
+
+  @include element('checker') { // or e('checker')
+
+    @include checked { // &:checked
+
+      @include with('control') { // & + .c-accordion__control
+        font-weight: bold;
+
+        @include with('content') { // & + .c-accordion__content
+          display: block;
+        }
+      }
+    }
+  }
+}
+
+@include utility('outskirt') { // or u('outskirt')
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+}
+```
+
+---
+
+`app.css`
+
+```css
+.c-accordion__control {
+  cursor: pointer;
+}
+
+.c-accordion__control:hover,
+.c-accordion__control:active {
+    text-decoration: underline;
+}
+
+.c-accordion__content {
+  display: none;
+}
+
+.c-accordion__checker:checked + .c-accordion__control {
+  font-weight: bold;
+}
+
+.c-accordion__checker:checked + .c-accordion__control + .c-accordion__content {
+  display: block;
+}
+
+.u-outskirt {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+}
+```
+
+---
+
+![Result](http://i.imgsafe.org/cfaaf85.png)
+
+---
