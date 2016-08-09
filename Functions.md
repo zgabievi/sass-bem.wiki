@@ -33,9 +33,9 @@ is-element('.form'); // @returns false
 #### is-modifier()
 
 ```scss
-is-element('.list__item'); // @returns false
-is-element('.navbar--inverse'); // @returns true
-is-element('.form'); // @returns false
+is-modifier('.list__item'); // @returns false
+is-modifier('.navbar--inverse'); // @returns true
+is-modifier('.form'); // @returns false
 ```
 
 #### math-min()
